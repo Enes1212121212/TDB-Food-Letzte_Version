@@ -249,7 +249,7 @@ img.heroMovie:not([src]){display:none}
         <div ref="{{heroWrapRef}}" style="position: absolute; inset: 0">
           <div class="heroVidBox">
             <img class="heroVid heroPoster" src="hero-poster.jpg" alt="{{t.heroVideoAria}}">
-            <video class="heroVid heroMovie" ref="{{heroVidRef}}" src="hero.mp4" poster="hero-poster.jpg" muted="true" playsinline="true" webkit-playsinline="true" preload="auto" aria-hidden="true"></video>
+            <video class="heroVid heroMovie" ref="{{heroVidRef}}" src="{{heroSrc}}" poster="hero-poster.jpg" muted="true" playsinline="true" webkit-playsinline="true" preload="auto" aria-hidden="true"></video>
             <img class="heroVid heroMovie" ref="{{heroAnimRef}}" alt="" aria-hidden="true">
             <div class="heroFade" aria-hidden="true"></div>
           </div>
@@ -2012,22 +2012,16 @@ class Component extends DCLogic {
     // Hero-Video: startet nach dem Lade-Bildschirm, spielt einmal und bleibt auf dem letzten Bild stehen
     // Hero-Video: startet nach dem Lade-Bildschirm, spielt einmal und bleibt auf dem letzten Bild stehen.
     // Blockiert ein Gerät das Video (z. B. iPhone im Stromsparmodus), läuft stattdessen dieselbe Szene als animiertes Bild.
-    var HERO_ANIM = "hero.webp";
+    var HERO_ANIM = window.innerWidth < 900 ? "hero-handy.webp" : "hero.webp";
     this.vidTimer = setTimeout(function () {
       var v = self.heroVid, img = self.heroAnim, shown = false, fallback = false;
       if (!v) return;
       var evs = ["touchstart", "touchend", "click", "keydown", "wheel", "scroll"];
       var removeAll = function () { evs.forEach(function (e) { document.removeEventListener(e, onGesture, true); }); };
       var show = function () { if (shown || fallback) return; shown = true; v.classList.add("laeuft"); removeAll(); clearTimeout(self.fallbackTimer); };
-      var tryPlay = function () {
-        try { v.muted = true; var p = v.play(); if (p && p.then) p.then(function () { setTimeout(function () { if (!v.paused) show(); }, 120); }, function () {}); } catch (e) {}
-      };
-      var onGesture = function () { if (!shown && !fallback) tryPlay(); };
-      v.addEventListener("playing", function () { setTimeout(function () { if (!v.paused) show(); }, 120); });
-      evs.forEach(function (e) { document.addEventListener(e, onGesture, { capture: true, passive: true }); });
-      tryPlay();
-      self.fallbackTimer = setTimeout(function () {
-        if (shown || !img) return;
+      // Ersatz-Animation nur, wenn das Handy das Video sperrt (z. B. Stromsparmodus) – nicht bei langsamem Netz
+      var ersatz = function () {
+        if (shown || fallback || !img) return;
         fallback = true; removeAll();
         try { v.pause(); } catch (e) {}
         img.onload = function () { img.classList.add("laeuft"); };
@@ -2036,7 +2030,16 @@ class Component extends DCLogic {
           fetch(HERO_ANIM).then(function (r) { if (!r.ok) throw 0; return r.blob(); })
             .then(function (b) { useUrl(URL.createObjectURL(b)); }, function () { useUrl(HERO_ANIM); });
         } catch (e) { useUrl(HERO_ANIM); }
-      }, 1500);
+      };
+      var tryPlay = function () {
+        try { v.muted = true; var p = v.play(); if (p && p.then) p.then(function () { setTimeout(function () { if (!v.paused) show(); }, 120); }, function (err) { if (err && err.name === "NotAllowedError") ersatz(); }); } catch (e) {}
+      };
+      var onGesture = function () { if (!shown && !fallback) tryPlay(); };
+      v.addEventListener("playing", function () { setTimeout(function () { if (!v.paused) show(); }, 120); });
+      evs.forEach(function (e) { document.addEventListener(e, onGesture, { capture: true, passive: true }); });
+      tryPlay();
+      // Notfall: Video startet nach 12 Sekunden immer noch nicht
+      self.fallbackTimer = setTimeout(function () { ersatz(); }, 12000);
     }, 1600);
     // iPhone dreht sich beim Scrollen (funktioniert in allen Browsern, auch Safari)
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -2215,6 +2218,7 @@ class Component extends DCLogic {
       heroWrapRef: function (el) { self.heroWrapEl = el; },
       heroDimRef: function (el) { self.heroDimEl = el; },
       heroTextRef: function (el) { self.heroTextEl = el; },
+      heroSrc: window.innerWidth < 900 ? "hero-handy.mp4" : "hero.mp4",
       heroVidRef: function (el) {
         self.heroVid = el;
         if (el) { el.muted = true; el.defaultMuted = true; el.playsInline = true; el.setAttribute("muted", ""); el.setAttribute("playsinline", ""); el.setAttribute("webkit-playsinline", ""); }
