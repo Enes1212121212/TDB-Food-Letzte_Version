@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sortiment – TDB Food | Meat &amp; More</title>
+<title>Sortiment: Hähnchen, Rind, Lamm &amp; mehr halal | TDB Food</title>
 <meta name="description" content="Hähnchen, Rind &amp; Jungbulle, Kalb, Lamm, Pute und Eier für Gastronomie und Handel im Rheinland. Alles halal geschlachtet.">
-<link rel="canonical" href="https://tdb-food.de/sortiment.html">
+<link rel="canonical" href="https://www.tdb-food.de/sortiment.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Sortiment – TDB Food | Meat &amp; More">
+<meta property="og:title" content="Sortiment: Hähnchen, Rind, Lamm &amp; mehr halal | TDB Food">
 <meta property="og:description" content="Hähnchen, Rind &amp; Jungbulle, Kalb, Lamm, Pute und Eier für Gastronomie und Handel im Rheinland. Alles halal geschlachtet.">
-<meta property="og:url" content="https://tdb-food.de/sortiment.html">
-<meta property="og:image" content="https://tdb-food.de/kuehlfahrzeug.jpg">
+<meta property="og:url" content="https://www.tdb-food.de/sortiment.html">
+<meta property="og:image" content="https://www.tdb-food.de/kuehlfahrzeug.jpg">
 <meta name="theme-color" content="#07090C">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="logo.svg">
@@ -170,6 +170,7 @@ html{scroll-behavior:smooth}
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12z"></path></svg>
             {{c.askLabel}}
           </a>
+          <sc-if value="{{c.more}}"><a class="navlink" href="{{c.moreHref}}" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 600; text-decoration: underline; text-underline-offset: 5px">{{c.moreLabel}}</a></sc-if>
         </div>
       </article>
     </sc-for>
@@ -216,6 +217,7 @@ html{scroll-behavior:smooth}
           <a class="navlink" href="halal.html">{{t.navHalal}}</a>
           <a class="navlink" href="liefergebiet.html">{{t.navArea}}</a>
           <a class="navlink" href="kontakt.html">{{t.navFaq}}</a>
+          <a class="navlink" href="halal-fleisch-grosshandel-koeln.html">Halal-Fleisch-Großhandel Köln</a>
           <a class="navlink" href="https://www.instagram.com/tdb_food" target="_blank" rel="noopener">Instagram</a>
         </nav>
         <div style="display: flex; flex-direction: column; gap: 12px; font-size: 15px; color: #A7AFB8">
@@ -244,7 +246,385 @@ html{scroll-behavior:smooth}
   </footer>
 </div>
 </template>
-<div id="root"></div>
+<div id="root">
+
+<div lang="de" style="min-height: 100vh; background: rgb(7, 9, 12); color: rgb(238, 242, 245); font-family: &quot;Inter Tight&quot;, system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: clip;">
+
+  <div class="progress" aria-hidden="true" style="position: fixed; top: 0px; left: 0px; right: 0px; height: 3px; z-index: 61; transform-origin: left center; background: rgb(140, 203, 240); box-shadow: rgb(140, 203, 240) 0px 0px 14px;"></div>
+
+  
+  <header style="position: fixed; top: 0px; left: 0px; right: 0px; z-index: 60; backdrop-filter: saturate(180%) blur(18px); background: rgba(7, 9, 12, 0.72); border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
+    <nav aria-label="Hauptmenü" style="max-width: 1280px; margin: 0px auto; padding: 0px 20px; min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px;">
+      <a href="index.html" aria-label="TDB Food | Meat &amp; More" style="display: flex; align-items: center; gap: 10px; text-decoration: none; flex-shrink: 0;">
+        <img alt="" src="logo.svg" style="width: 44px; height: 44px; border-radius: 50%; display: block;">
+        <span style="display: flex; align-items: baseline; gap: 7px; white-space: nowrap;"><span style="font-size: 19px; font-weight: 900; letter-spacing: -0.02em; color: rgb(140, 203, 240);">TDB Food</span><span class="hideSm" style="font-size: 15px; font-weight: 600; color: rgb(142, 150, 159);">| Meat &amp; More</span></span>
+      </a>
+      <div class="navDesk" style="gap: 26px; font-size: 14px; font-weight: 500; align-items: center;">
+        
+          <a class="navlink" href="index.html" aria-current="false">Start</a>
+        
+          <a class="navlink" href="sortiment.html" aria-current="page" style="color: rgb(140, 203, 240); font-weight: 700;">Sortiment</a>
+        
+          <a class="navlink" href="halal.html" aria-current="false">Halal</a>
+        
+          <a class="navlink" href="ueber-uns.html" aria-current="false">Über uns</a>
+        
+          <a class="navlink" href="liefergebiet.html" aria-current="false">Liefergebiet</a>
+        
+          <a class="navlink" href="kontakt.html" aria-current="false">Kontakt</a>
+        
+      </div>
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <div style="position: relative;">
+          <button type="button" class="langBtn" aria-expanded="false" aria-label="Sprache wählen" style="min-height: 44px; padding: 0px 12px; display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.18); background: none; color: rgb(238, 242, 245); font-style: inherit; font-variant: inherit; font-weight: 600; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; cursor: pointer;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"></path></svg>
+            DE
+          </button>
+          
+        </div>
+        <a class="cta navDesk" href="kontakt.html" style="align-items: center; min-height: 44px; padding: 0px 18px; border-radius: 999px; background: rgb(140, 203, 240); color: rgb(7, 9, 12); font-size: 14px; font-weight: 700; text-decoration: none;">Anfragen</a>
+        <button class="navMob" type="button" aria-expanded="false" aria-label="Menü" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.18); background: none; color: rgb(238, 242, 245); cursor: pointer; align-items: center; justify-content: center;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+    </nav>
+    
+  </header>
+
+  
+  <section style="position: relative; padding: 170px 24px 60px; overflow: hidden;">
+    <div aria-hidden="true" style="position: absolute; left: 50%; top: 30%; width: 1100px; height: 1100px; transform: translate(-50%, -50%); border-radius: 50%; background: radial-gradient(circle, rgba(140, 203, 240, 0.12) 0%, rgba(7, 9, 12, 0) 62%);"></div>
+    <div style="position: relative; max-width: 1240px; margin: 0px auto;">
+      <nav aria-label="Breadcrumb" class="fadeUp" style="display: flex; gap: 8px; font-size: 14px; color: rgb(142, 150, 159);"><a class="navlink" href="index.html">Start</a><span aria-hidden="true">/</span><span style="color: rgb(238, 242, 245);">Sortiment</span></nav>
+      <h1 style="margin: 28px 0px 0px; font-size: clamp(52px, 9vw, 140px); line-height: 0.98; letter-spacing: -0.055em; font-weight: 900; perspective: 900px; padding-bottom: 0.06em;">
+        <span class="word" style="animation-delay: 0.1s;">Alles aus</span><br>
+        <span class="word" style="animation-delay: 0.25s; color: rgb(140, 203, 240);">einer Hand.</span>
+      </h1>
+      <p class="fadeUp" style="margin: 26px 0px 0px; max-width: 640px; font-size: clamp(18px, 2vw, 22px); line-height: 1.5; color: rgb(167, 175, 184); animation-delay: 0.45s;">Sechs Kategorien für Restaurant, Imbiss, Café und Theke. Jedes Stück Fleisch halal geschlachtet.</p>
+      <div class="fadeUp" style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 10px; animation-delay: 0.6s;">
+        
+          <a class="jump" href="#kat-1" style="display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0px 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.18); color: rgb(238, 242, 245); font-size: 15px; font-weight: 600; text-decoration: none;"><span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 12px; color: rgb(140, 203, 240);">01</span>Hähnchen</a>
+        
+          <a class="jump" href="#kat-2" style="display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0px 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.18); color: rgb(238, 242, 245); font-size: 15px; font-weight: 600; text-decoration: none;"><span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 12px; color: rgb(140, 203, 240);">02</span>Rind &amp; Jungbulle</a>
+        
+          <a class="jump" href="#kat-3" style="display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0px 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.18); color: rgb(238, 242, 245); font-size: 15px; font-weight: 600; text-decoration: none;"><span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 12px; color: rgb(140, 203, 240);">03</span>Kalb</a>
+        
+          <a class="jump" href="#kat-4" style="display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0px 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.18); color: rgb(238, 242, 245); font-size: 15px; font-weight: 600; text-decoration: none;"><span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 12px; color: rgb(140, 203, 240);">04</span>Lamm</a>
+        
+          <a class="jump" href="#kat-5" style="display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0px 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.18); color: rgb(238, 242, 245); font-size: 15px; font-weight: 600; text-decoration: none;"><span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 12px; color: rgb(140, 203, 240);">05</span>Pute</a>
+        
+          <a class="jump" href="#kat-6" style="display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0px 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.18); color: rgb(238, 242, 245); font-size: 15px; font-weight: 600; text-decoration: none;"><span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 12px; color: rgb(140, 203, 240);">06</span>Eier</a>
+        
+      </div>
+    </div>
+  </section>
+
+  
+  <section style="max-width: 1240px; margin: 0px auto; padding: 40px 24px 120px; display: flex; flex-direction: column; gap: 110px;">
+    
+      <article id="kat-1" style="display: flex; flex-flow: wrap; gap: 56px; align-items: center; scroll-margin-top: 100px;">
+        <div class="imgIn" style="flex: 1 1 440px; min-width: 0px; border-radius: 32px; overflow: hidden;">
+          
+            <div style="aspect-ratio: 4 / 3; position: relative; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.07); border-radius: 32px; background: rgb(7, 9, 12);">
+              <video class="prodVid" poster="produkt-haehnchen.jpg" playsinline="true" webkit-playsinline="true" preload="none" aria-label="Hähnchen" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%;"></video>
+            </div>
+          
+          
+        </div>
+        <div class="reveal" style="flex: 1 1 400px; min-width: 0px; display: flex; flex-direction: column; gap: 20px;">
+          <span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 14px; color: rgb(140, 203, 240);">01 / 06</span>
+          <h2 style="margin: 0px; font-size: clamp(44px, 6vw, 88px); line-height: 1; letter-spacing: -0.05em; font-weight: 900; padding-bottom: 0.04em;">Hähnchen</h2>
+          <p style="margin: 0px; font-size: 19px; line-height: 1.6; color: rgb(167, 175, 184);">Ganzes Hähnchen, Brust, Schenkel, Flügel – so portioniert, wie deine Küche arbeitet. Der Klassiker, der nie ausgehen darf.</p>
+          <div>
+            <p style="margin: 0px 0px 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(238, 242, 245);">Typische Stücke</p>
+            <ul style="margin: 0px; padding: 0px; list-style: none; display: flex; flex-wrap: wrap; gap: 8px;">
+              
+                <li style="padding: 10px 16px; border-radius: 999px; background: rgb(16, 21, 27); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 15px; font-weight: 600;">Ganzes Hähnchen</li>
+              
+                <li style="padding: 10px 16px; border-radius: 999px; background: rgb(16, 21, 27); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 15px; font-weight: 600;">Brust</li>
+              
+                <li style="padding: 10px 16px; border-radius: 999px; background: rgb(16, 21, 27); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 15px; font-weight: 600;">Schenkel</li>
+              
+                <li style="padding: 10px 16px; border-radius: 999px; background: rgb(16, 21, 27); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 15px; font-weight: 600;">Flügel</li>
+              
+            </ul>
+          </div>
+          
+            <span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(140, 203, 240, 0.4); color: rgb(140, 203, 240); font-size: 14px; font-weight: 600;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>
+              Halal geschlachtet
+            </span>
+          
+          <a class="cta" href="kontakt.html" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 54px; padding: 0px 26px; border-radius: 999px; background: rgb(140, 203, 240); color: rgb(7, 9, 12); font-size: 16px; font-weight: 700; text-decoration: none;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12z"></path></svg>
+            Hähnchen anfragen
+          </a>
+          <a class="navlink" href="haehnchen-grosshandel.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 600; text-decoration: underline; text-underline-offset: 5px;">Mehr zu Hähnchen</a>
+        </div>
+      </article>
+    
+      <article id="kat-2" style="display: flex; flex-flow: row-reverse wrap; gap: 56px; align-items: center; scroll-margin-top: 100px;">
+        <div class="imgIn" style="flex: 1 1 440px; min-width: 0px; border-radius: 32px; overflow: hidden;">
+          
+            <div style="aspect-ratio: 4 / 3; position: relative; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.07); border-radius: 32px; background: rgb(7, 9, 12);">
+              <video class="prodVid" poster="produkt-rind.jpg" playsinline="true" webkit-playsinline="true" preload="none" aria-label="Rind &amp; Jungbulle" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%;"></video>
+            </div>
+          
+          
+        </div>
+        <div class="reveal" style="flex: 1 1 400px; min-width: 0px; display: flex; flex-direction: column; gap: 20px;">
+          <span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 14px; color: rgb(140, 203, 240);">02 / 06</span>
+          <h2 style="margin: 0px; font-size: clamp(44px, 6vw, 88px); line-height: 1; letter-spacing: -0.05em; font-weight: 900; padding-bottom: 0.04em;">Rind &amp; Jungbulle</h2>
+          <p style="margin: 0px; font-size: 19px; line-height: 1.6; color: rgb(167, 175, 184);">Vom Hackfleisch für den Imbiss bis zu Steaks und Braten für dein Restaurant.</p>
+          <div>
+            <p style="margin: 0px 0px 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(238, 242, 245);">Typische Stücke</p>
+            <ul style="margin: 0px; padding: 0px; list-style: none; display: flex; flex-wrap: wrap; gap: 8px;">
+              
+                <li style="padding: 10px 16px; border-radius: 999px; background: rgb(16, 21, 27); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 15px; font-weight: 600;">Hackfleisch</li>
+              
+                <li style="padding: 10px 16px; border-radius: 999px; background: rgb(16, 21, 27); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 15px; font-weight: 600;">Steaks</li>
+              
+                <li style="padding: 10px 16px; border-radius: 999px; background: rgb(16, 21, 27); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 15px; font-weight: 600;">Braten</li>
+              
+            </ul>
+          </div>
+          
+            <span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(140, 203, 240, 0.4); color: rgb(140, 203, 240); font-size: 14px; font-weight: 600;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>
+              Halal geschlachtet
+            </span>
+          
+          <a class="cta" href="kontakt.html" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 54px; padding: 0px 26px; border-radius: 999px; background: rgb(140, 203, 240); color: rgb(7, 9, 12); font-size: 16px; font-weight: 700; text-decoration: none;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12z"></path></svg>
+            Rind &amp; Jungbulle anfragen
+          </a>
+          <a class="navlink" href="rindfleisch-grosshandel.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 600; text-decoration: underline; text-underline-offset: 5px;">Mehr zu Rind &amp; Jungbulle</a>
+        </div>
+      </article>
+    
+      <article id="kat-3" style="display: flex; flex-flow: wrap; gap: 56px; align-items: center; scroll-margin-top: 100px;">
+        <div class="imgIn" style="flex: 1 1 440px; min-width: 0px; border-radius: 32px; overflow: hidden;">
+          
+            <div style="aspect-ratio: 4 / 3; position: relative; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.07); border-radius: 32px; background: rgb(7, 9, 12);">
+              <video class="prodVid" poster="produkt-kalb.jpg" playsinline="true" webkit-playsinline="true" preload="none" aria-label="Kalb" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%;"></video>
+            </div>
+          
+          
+        </div>
+        <div class="reveal" style="flex: 1 1 400px; min-width: 0px; display: flex; flex-direction: column; gap: 20px;">
+          <span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 14px; color: rgb(140, 203, 240);">03 / 06</span>
+          <h2 style="margin: 0px; font-size: clamp(44px, 6vw, 88px); line-height: 1; letter-spacing: -0.05em; font-weight: 900; padding-bottom: 0.04em;">Kalb</h2>
+          <p style="margin: 0px; font-size: 19px; line-height: 1.6; color: rgb(167, 175, 184);">Zart, hell, sauber pariert. Für Schnitzel, Ragout und Geschnetzeltes.</p>
+          <div>
+            <p style="margin: 0px 0px 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(238, 242, 245);">Typische Stücke</p>
+            <ul style="margin: 0px; padding: 0px; list-style: none; display: flex; flex-wrap: wrap; gap: 8px;">
+              
+                <li style="padding: 10px 16px; border-radius: 999px; background: rgb(16, 21, 27); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 15px; font-weight: 600;">Schnitzel</li>
+              
+                <li style="padding: 10px 16px; border-radius: 999px; background: rgb(16, 21, 27); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 15px; font-weight: 600;">Ragout</li>
+              
+                <li style="padding: 10px 16px; border-radius: 999px; background: rgb(16, 21, 27); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 15px; font-weight: 600;">Geschnetzeltes</li>
+              
+            </ul>
+          </div>
+          
+            <span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(140, 203, 240, 0.4); color: rgb(140, 203, 240); font-size: 14px; font-weight: 600;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>
+              Halal geschlachtet
+            </span>
+          
+          <a class="cta" href="kontakt.html" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 54px; padding: 0px 26px; border-radius: 999px; background: rgb(140, 203, 240); color: rgb(7, 9, 12); font-size: 16px; font-weight: 700; text-decoration: none;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12z"></path></svg>
+            Kalb anfragen
+          </a>
+          <a class="navlink" href="kalbfleisch-grosshandel.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 600; text-decoration: underline; text-underline-offset: 5px;">Mehr zu Kalb</a>
+        </div>
+      </article>
+    
+      <article id="kat-4" style="display: flex; flex-flow: row-reverse wrap; gap: 56px; align-items: center; scroll-margin-top: 100px;">
+        <div class="imgIn" style="flex: 1 1 440px; min-width: 0px; border-radius: 32px; overflow: hidden;">
+          
+            <div style="aspect-ratio: 4 / 3; position: relative; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.07); border-radius: 32px; background: rgb(7, 9, 12);">
+              <video class="prodVid" poster="produkt-lamm.jpg" playsinline="true" webkit-playsinline="true" preload="none" aria-label="Lamm" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: 68% 75%;"></video>
+            </div>
+          
+          
+        </div>
+        <div class="reveal" style="flex: 1 1 400px; min-width: 0px; display: flex; flex-direction: column; gap: 20px;">
+          <span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 14px; color: rgb(140, 203, 240);">04 / 06</span>
+          <h2 style="margin: 0px; font-size: clamp(44px, 6vw, 88px); line-height: 1; letter-spacing: -0.05em; font-weight: 900; padding-bottom: 0.04em;">Lamm</h2>
+          <p style="margin: 0px; font-size: 19px; line-height: 1.6; color: rgb(167, 175, 184);">Keule, Schulter, Kotelett – für Grill, Ofen und Schmorgerichte.</p>
+          <div>
+            <p style="margin: 0px 0px 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(238, 242, 245);">Typische Stücke</p>
+            <ul style="margin: 0px; padding: 0px; list-style: none; display: flex; flex-wrap: wrap; gap: 8px;">
+              
+                <li style="padding: 10px 16px; border-radius: 999px; background: rgb(16, 21, 27); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 15px; font-weight: 600;">Keule</li>
+              
+                <li style="padding: 10px 16px; border-radius: 999px; background: rgb(16, 21, 27); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 15px; font-weight: 600;">Schulter</li>
+              
+                <li style="padding: 10px 16px; border-radius: 999px; background: rgb(16, 21, 27); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 15px; font-weight: 600;">Kotelett</li>
+              
+            </ul>
+          </div>
+          
+            <span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(140, 203, 240, 0.4); color: rgb(140, 203, 240); font-size: 14px; font-weight: 600;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>
+              Halal geschlachtet
+            </span>
+          
+          <a class="cta" href="kontakt.html" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 54px; padding: 0px 26px; border-radius: 999px; background: rgb(140, 203, 240); color: rgb(7, 9, 12); font-size: 16px; font-weight: 700; text-decoration: none;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12z"></path></svg>
+            Lamm anfragen
+          </a>
+          <a class="navlink" href="lammfleisch-grosshandel.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 600; text-decoration: underline; text-underline-offset: 5px;">Mehr zu Lamm</a>
+        </div>
+      </article>
+    
+      <article id="kat-5" style="display: flex; flex-flow: wrap; gap: 56px; align-items: center; scroll-margin-top: 100px;">
+        <div class="imgIn" style="flex: 1 1 440px; min-width: 0px; border-radius: 32px; overflow: hidden;">
+          
+            <div style="aspect-ratio: 4 / 3; position: relative; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.07); border-radius: 32px; background: rgb(7, 9, 12);">
+              <video class="prodVid" poster="produkt-pute.jpg" playsinline="true" webkit-playsinline="true" preload="none" aria-label="Pute" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: 45% 60%;"></video>
+            </div>
+          
+          
+        </div>
+        <div class="reveal" style="flex: 1 1 400px; min-width: 0px; display: flex; flex-direction: column; gap: 20px;">
+          <span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 14px; color: rgb(140, 203, 240);">05 / 06</span>
+          <h2 style="margin: 0px; font-size: clamp(44px, 6vw, 88px); line-height: 1; letter-spacing: -0.05em; font-weight: 900; padding-bottom: 0.04em;">Pute</h2>
+          <p style="margin: 0px; font-size: 19px; line-height: 1.6; color: rgb(167, 175, 184);">Mager, vielseitig, verlässlich. Von Brustfilet bis Oberkeule.</p>
+          <div>
+            <p style="margin: 0px 0px 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(238, 242, 245);">Typische Stücke</p>
+            <ul style="margin: 0px; padding: 0px; list-style: none; display: flex; flex-wrap: wrap; gap: 8px;">
+              
+                <li style="padding: 10px 16px; border-radius: 999px; background: rgb(16, 21, 27); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 15px; font-weight: 600;">Brustfilet</li>
+              
+                <li style="padding: 10px 16px; border-radius: 999px; background: rgb(16, 21, 27); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 15px; font-weight: 600;">Oberkeule</li>
+              
+            </ul>
+          </div>
+          
+            <span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(140, 203, 240, 0.4); color: rgb(140, 203, 240); font-size: 14px; font-weight: 600;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>
+              Halal geschlachtet
+            </span>
+          
+          <a class="cta" href="kontakt.html" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 54px; padding: 0px 26px; border-radius: 999px; background: rgb(140, 203, 240); color: rgb(7, 9, 12); font-size: 16px; font-weight: 700; text-decoration: none;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12z"></path></svg>
+            Pute anfragen
+          </a>
+          <a class="navlink" href="putenfleisch-grosshandel.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 600; text-decoration: underline; text-underline-offset: 5px;">Mehr zu Pute</a>
+        </div>
+      </article>
+    
+      <article id="kat-6" style="display: flex; flex-flow: row-reverse wrap; gap: 56px; align-items: center; scroll-margin-top: 100px;">
+        <div class="imgIn" style="flex: 1 1 440px; min-width: 0px; border-radius: 32px; overflow: hidden;">
+          
+            <div style="aspect-ratio: 4 / 3; position: relative; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.07); border-radius: 32px; background: rgb(7, 9, 12);">
+              <video class="prodVid" poster="produkt-eier.jpg" playsinline="true" webkit-playsinline="true" preload="none" aria-label="Eier" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: 70% 60%;"></video>
+            </div>
+          
+          
+        </div>
+        <div class="reveal" style="flex: 1 1 400px; min-width: 0px; display: flex; flex-direction: column; gap: 20px;">
+          <span style="font-family: ui-monospace, &quot;SF Mono&quot;, Menlo, Consolas, monospace; font-size: 14px; color: rgb(140, 203, 240);">06 / 06</span>
+          <h2 style="margin: 0px; font-size: clamp(44px, 6vw, 88px); line-height: 1; letter-spacing: -0.05em; font-weight: 900; padding-bottom: 0.04em;">Eier</h2>
+          <p style="margin: 0px; font-size: 19px; line-height: 1.6; color: rgb(167, 175, 184);">Frische Eier für Küche, Frühstück und Backstube – einfach mit auf deine Bestellung.</p>
+          <div>
+            <p style="margin: 0px 0px 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(238, 242, 245);">Typische Stücke</p>
+            <ul style="margin: 0px; padding: 0px; list-style: none; display: flex; flex-wrap: wrap; gap: 8px;">
+              
+                <li style="padding: 10px 16px; border-radius: 999px; background: rgb(16, 21, 27); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 15px; font-weight: 600;">Frische Eier</li>
+              
+            </ul>
+          </div>
+          
+          <a class="cta" href="kontakt.html" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 54px; padding: 0px 26px; border-radius: 999px; background: rgb(140, 203, 240); color: rgb(7, 9, 12); font-size: 16px; font-weight: 700; text-decoration: none;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12z"></path></svg>
+            Eier anfragen
+          </a>
+          
+        </div>
+      </article>
+    
+    <p class="reveal" style="margin: 0px; text-align: center; font-size: 18px; color: rgb(167, 175, 184);">Weitere Stücke und Mengen auf Anfrage – schreib uns einfach.</p>
+  </section>
+
+  
+  <section style="padding: 0px 24px 140px;">
+    <div class="reveal" style="max-width: 1240px; margin: 0px auto; border-radius: 40px; background: rgb(140, 203, 240); color: rgb(7, 9, 12); padding: clamp(36px, 6vw, 80px); display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between;">
+      <h2 style="margin: 0px; font-size: clamp(36px, 5vw, 72px); line-height: 1; letter-spacing: -0.05em; font-weight: 900; padding-bottom: 0.06em;">Bereit für einen Lieferanten,<br>der liefert?</h2>
+      <a class="cta" href="kontakt.html" style="display: inline-flex; align-items: center; min-height: 58px; padding: 0px 32px; border-radius: 999px; background: rgb(7, 9, 12); color: rgb(238, 242, 245); font-size: 18px; font-weight: 700; text-decoration: none;">Jetzt anfragen</a>
+    </div>
+  </section>
+
+  <a class="fab" href="https://wa.me/4917624115839" target="_blank" rel="noopener" aria-label="Per WhatsApp schreiben" style="position: fixed; right: 20px; bottom: 20px; z-index: 70; width: 64px; height: 64px; border-radius: 50%; background: rgb(37, 211, 102); color: rgb(255, 255, 255); display: flex; align-items: center; justify-content: center; box-shadow: rgba(0, 0, 0, 0.5) 0px 14px 40px;">
+    <span class="fabPing" aria-hidden="true" style="position: absolute; inset: 0px; border-radius: 50%; border: 2px solid rgb(37, 211, 102);"></span>
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.9 11.9 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.413"></path></svg>
+  </a>
+
+  
+  <footer style="background: rgb(4, 5, 7); border-top: 1px solid rgba(255, 255, 255, 0.07); padding: 80px 24px 32px;">
+    <div style="max-width: 1240px; margin: 0px auto;">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 40px;">
+        <div style="display: flex; flex-direction: column; gap: 16px;">
+          <a href="index.html" aria-label="TDB Food | Meat &amp; More" style="display: block; width: 96px; height: 96px;"><img alt="TDB Food | Meat &amp; More" src="logo.svg" style="width: 96px; height: 96px; border-radius: 50%; display: block;"></a>
+          <span style="font-size: 18px; font-weight: 800; letter-spacing: -0.01em;"><span style="color: rgb(140, 203, 240);">TDB Food</span> <span style="color: rgb(142, 150, 159);">| Meat &amp; More</span></span>
+          <p style="margin: 0px; font-size: 15px; line-height: 1.55; color: rgb(167, 175, 184);">Fleischgroßhandel für Gastronomie und Handel im Rheinland. Alles halal geschlachtet.</p>
+          <div style="display: flex; gap: 10px;">
+            <a href="https://www.instagram.com/tdb_food" target="_blank" rel="noopener" aria-label="Instagram @tdb_food" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center;">
+              <svg width="34" height="34" viewBox="0 0 56 56" aria-hidden="true"><defs><radialGradient id="igB" cx="0.3" cy="1.07" r="1.2"><stop offset="0" stop-color="#FDF497"></stop><stop offset="0.08" stop-color="#FDF497"></stop><stop offset="0.45" stop-color="#FD5949"></stop><stop offset="0.6" stop-color="#D6249F"></stop><stop offset="0.9" stop-color="#285AEB"></stop></radialGradient></defs><rect width="56" height="56" rx="15" fill="url(#igB)"></rect><rect x="12" y="12" width="32" height="32" rx="9.5" fill="none" stroke="#fff" stroke-width="3.6"></rect><circle cx="28" cy="28" r="7.6" fill="none" stroke="#fff" stroke-width="3.6"></circle><circle cx="37.4" cy="18.6" r="2.3" fill="#fff"></circle></svg>
+            </a>
+            <a href="https://wa.me/4917624115839" target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center;">
+              <span style="width: 34px; height: 34px; border-radius: 9px; background: rgb(37, 211, 102); display: flex; align-items: center; justify-content: center;"><svg width="22" height="22" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.9 11.9 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.413"></path></svg></span>
+            </a>
+          </div>
+        </div>
+        <nav aria-label="Sortiment" style="display: flex; flex-direction: column; gap: 12px; font-size: 15px;">
+          <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(238, 242, 245); margin-bottom: 4px;">Sortiment</span>
+          <a class="navlink" href="haehnchen-grosshandel.html">Hähnchen</a><a class="navlink" href="rindfleisch-grosshandel.html">Rind &amp; Jungbulle</a><a class="navlink" href="kalbfleisch-grosshandel.html">Kalb</a><a class="navlink" href="lammfleisch-grosshandel.html">Lamm</a><a class="navlink" href="putenfleisch-grosshandel.html">Pute</a><a class="navlink" href="sortiment.html#kat-6">Eier</a>
+        </nav>
+        <nav aria-label="Unternehmen" style="display: flex; flex-direction: column; gap: 12px; font-size: 15px;">
+          <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(238, 242, 245); margin-bottom: 4px;">Unternehmen</span>
+          <a class="navlink" href="ueber-uns.html">Über uns</a>
+          <a class="navlink" href="halal.html">Halal</a>
+          <a class="navlink" href="liefergebiet.html">Liefergebiet</a>
+          <a class="navlink" href="kontakt.html">FAQ</a>
+          <a class="navlink" href="halal-fleisch-grosshandel-koeln.html">Halal-Fleisch-Großhandel Köln</a>
+          <a class="navlink" href="https://www.instagram.com/tdb_food" target="_blank" rel="noopener">Instagram</a>
+        </nav>
+        <div style="display: flex; flex-direction: column; gap: 12px; font-size: 15px; color: rgb(167, 175, 184);">
+          <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(238, 242, 245); margin-bottom: 4px;">Kontakt</span>
+          <span>TDB GmbH<br>Marconistraße 34<br>50769 Köln</span>
+          <a class="navlink" href="tel:+4917624115839">+49 176 24115839</a>
+          <a class="navlink" href="mailto:info@tdb-food.de">info@tdb-food.de</a>
+          <a class="navlink" href="https://wa.me/4917624115839" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div style="margin-top: 64px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, 0.08); display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; font-size: 14px; color: rgb(142, 150, 159);">
+        <span>© 2026 TDB GmbH. Alle Rechte vorbehalten.</span>
+        <div style="display: flex; gap: 22px; flex-wrap: wrap; align-items: center;">
+          <a class="navlink" href="impressum.html">Impressum</a>
+          <a class="navlink" href="datenschutz.html">Datenschutz</a>
+          <span aria-hidden="true" style="width: 1px; height: 16px; background: rgba(255, 255, 255, 0.15);"></span>
+          
+            <button type="button" class="langFoot" aria-pressed="true" style="min-width: 44px; min-height: 44px; border: 0px; background: none; font-style: inherit; font-variant: inherit; font-weight: 700; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; cursor: pointer; color: rgb(140, 203, 240);">DE</button>
+          
+            <button type="button" class="langFoot" aria-pressed="false" style="min-width: 44px; min-height: 44px; border: 0px; background: none; font-style: inherit; font-variant: inherit; font-weight: 700; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; cursor: pointer; color: rgb(142, 150, 159);">EN</button>
+          
+            <button type="button" class="langFoot" aria-pressed="false" style="min-width: 44px; min-height: 44px; border: 0px; background: none; font-style: inherit; font-variant: inherit; font-weight: 700; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; cursor: pointer; color: rgb(142, 150, 159);">KU</button>
+          
+            <button type="button" class="langFoot" aria-pressed="false" style="min-width: 44px; min-height: 44px; border: 0px; background: none; font-style: inherit; font-variant: inherit; font-weight: 700; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; cursor: pointer; color: rgb(142, 150, 159);">TR</button>
+          
+          <a href="#" aria-label="Nach oben" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.18); display: flex; align-items: center; justify-content: center; color: rgb(238, 242, 245);">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 15l-6-6-6 6"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+</div><!--/root-->
 <script src="runtime.js"></script>
 <script>
 
@@ -351,7 +731,7 @@ class Component extends DCLogic {
     var t = v.t;
     v.cats = t.cats.map(function (name, i) {
       return {
-        name: name, num: "0" + (i + 1), id: "kat-" + (i + 1), anchor: "#kat-" + (i + 1), footHref: "#kat-" + (i + 1),
+        name: name, num: "0" + (i + 1), id: "kat-" + (i + 1), anchor: "#kat-" + (i + 1), footHref: ["haehnchen-grosshandel.html","rindfleisch-grosshandel.html","kalbfleisch-grosshandel.html","lammfleisch-grosshandel.html","putenfleisch-grosshandel.html","sortiment.html#kat-6"][i], more: i < 5, moreHref: ["haehnchen-grosshandel.html","rindfleisch-grosshandel.html","kalbfleisch-grosshandel.html","lammfleisch-grosshandel.html","putenfleisch-grosshandel.html","sortiment.html#kat-6"][i], moreLabel: { de: "Mehr zu ", en: "More about ", ku: "Zêdetir: ", tr: "Daha fazla: " }[v.lang] + name,
         text: t.texts[i], cuts: t.cuts[i], halal: i < 5, photo: t.photo + " · " + name,
         vid: PROD_MEDIA[i] ? PROD_MEDIA[i].v : "", vidStyle: "position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: " + (PROD_MEDIA[i] && PROD_MEDIA[i].pos ? PROD_MEDIA[i].pos : "50% 70%"), poster: PROD_MEDIA[i] ? PROD_MEDIA[i].p : "", noVid: !PROD_MEDIA[i],
         askLabel: t.ask.replace("{x}", name),
