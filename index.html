@@ -2012,7 +2012,8 @@ class Component extends DCLogic {
     // Hero-Video: startet nach dem Lade-Bildschirm, spielt einmal und bleibt auf dem letzten Bild stehen
     // Hero-Video: startet nach dem Lade-Bildschirm, spielt einmal und bleibt auf dem letzten Bild stehen.
     // Blockiert ein Gerät das Video (z. B. iPhone im Stromsparmodus), läuft stattdessen dieselbe Szene als animiertes Bild.
-    var HERO_ANIM = window.innerWidth < 900 ? "hero-handy.webp" : "hero.webp";
+    var HANDY = window.innerWidth < 900;   // nur Handy-Ansicht; am PC bleibt alles wie bisher
+    var HERO_ANIM = HANDY ? "hero-handy.webp" : "hero.webp";
     this.vidTimer = setTimeout(function () {
       var v = self.heroVid, img = self.heroAnim, shown = false, fallback = false;
       if (!v) return;
@@ -2032,14 +2033,14 @@ class Component extends DCLogic {
         } catch (e) { useUrl(HERO_ANIM); }
       };
       var tryPlay = function () {
-        try { v.muted = true; var p = v.play(); if (p && p.then) p.then(function () { setTimeout(function () { if (!v.paused) show(); }, 120); }, function (err) { if (err && err.name === "NotAllowedError") ersatz(); }); } catch (e) {}
+        try { v.muted = true; var p = v.play(); if (p && p.then) p.then(function () { setTimeout(function () { if (!v.paused) show(); }, 120); }, function (err) { if (HANDY && err && err.name === "NotAllowedError") ersatz(); }); } catch (e) {}
       };
       var onGesture = function () { if (!shown && !fallback) tryPlay(); };
       v.addEventListener("playing", function () { setTimeout(function () { if (!v.paused) show(); }, 120); });
       evs.forEach(function (e) { document.addEventListener(e, onGesture, { capture: true, passive: true }); });
       tryPlay();
-      // Notfall: Video startet nach 12 Sekunden immer noch nicht
-      self.fallbackTimer = setTimeout(function () { ersatz(); }, 12000);
+      // Notfall, falls das Video nicht startet: Handy nach 12 s, PC wie bisher nach 1,5 s
+      self.fallbackTimer = setTimeout(function () { ersatz(); }, HANDY ? 12000 : 1500);
     }, 1600);
     // iPhone dreht sich beim Scrollen (funktioniert in allen Browsern, auch Safari)
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -2218,7 +2219,7 @@ class Component extends DCLogic {
       heroWrapRef: function (el) { self.heroWrapEl = el; },
       heroDimRef: function (el) { self.heroDimEl = el; },
       heroTextRef: function (el) { self.heroTextEl = el; },
-      heroSrc: window.innerWidth < 900 ? "hero-handy.mp4" : "hero.mp4",
+      heroSrc: (self.heroSrc = self.heroSrc || (window.innerWidth < 900 ? "hero-handy.mp4" : "hero.mp4")),
       heroVidRef: function (el) {
         self.heroVid = el;
         if (el) { el.muted = true; el.defaultMuted = true; el.playsInline = true; el.setAttribute("muted", ""); el.setAttribute("playsinline", ""); el.setAttribute("webkit-playsinline", ""); }
